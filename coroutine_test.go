@@ -3,8 +3,8 @@ package coroutine_test
 import (
 	"testing"
 
-	"github.com/aura-studio/boost/safe"
 	"github.com/aura-studio/coroutine"
+	"github.com/aura-studio/safe"
 	. "github.com/frankban/quicktest"
 )
 

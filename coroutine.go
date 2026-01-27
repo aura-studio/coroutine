@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/aura-studio/boost/safe"
+	"github.com/aura-studio/safe"
 )
 
 var (
