@@ -52,7 +52,7 @@ func TestStart(t *testing.T) {
 			output, err := co.Resume("World")
 
 			c.Assert(err, IsNil)
-			c.Assert(output, DeepEquals, "Hello")
+			c.Assert(output, DeepEquals, []any{"Hello"})
 			return nil
 		})
 
